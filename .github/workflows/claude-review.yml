@@ -37,7 +37,7 @@ jobs:
           fetch-depth: 1
 
       - name: Review pull request
-        uses: anthropics/claude-code-action@756cc22e19660d20e8cc9496b4f242475a7f7790 # v1
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1
         with:
           # Minted by `claude setup-token`; bills to the Claude subscription
           # rather than API credits. The token expires after a year — when this
